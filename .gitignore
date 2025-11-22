@@ -29,7 +29,7 @@ ENV/
 .streamlit/
 
 # Database (Optional: exclude if you want users to regenerate it)
-student_performance.db
+# student_performance.db
 
 # IDEs
 .vscode/
